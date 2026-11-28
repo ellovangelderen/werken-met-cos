@@ -36,6 +36,9 @@ Ello is. In oudere berichten staat nog de vorige ondertekening
    Hoor je onverwacht niets terwijl je een antwoord verwachtte, app hem dan
    direct.
 
+Krijg je geen reactie? Noem Cas dan bij naam, dan weet de assistent dat je hem
+aanspreekt.
+
 ## Wat de CoS nooit doet
 
 - Doen alsof hij Ello is, of toezeggingen doen die alleen Ello kan doen
